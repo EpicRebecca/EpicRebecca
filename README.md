@@ -12,7 +12,7 @@ Human-led. Taste-driven. Without exception.
 
 𝘾𝙧𝙚𝙖𝙩𝙞𝙫𝙚 𝙨𝙩𝙧𝙖𝙩𝙚𝙜𝙞𝙨𝙩, 𝙙𝙚𝙨𝙞𝙜𝙣 𝙥𝙧𝙞𝙣𝙘𝙞𝙥𝙖𝙡, 𝙛𝙤𝙪𝙣𝙙𝙚𝙧 𝙤𝙛 𝙀𝙥𝙞𝙘 𝙋𝙡𝙖𝙮𝙙𝙖𝙩𝙚, 𝙖𝙣 𝙚𝙣𝙙𝙡𝙚𝙨𝙨𝙡𝙮 𝙘𝙪𝙧𝙞𝙤𝙪𝙨 𝘼𝙄 𝙗𝙪𝙞𝙡𝙙𝙚𝙧 𝙖𝙣𝙙 𝙂𝙚𝙣 𝘼𝙡𝙥𝙝𝙖 𝙢𝙤𝙢.
 
-With 20 years producing TV commercials and content, 5 years running my own creative brand consultancy, and several decades spotting signals, my work joyfully explores the intersection of brand, design, culture, human behavior in an ever-evolving AI-forward world.
+With 20 years producing TV commercials and content, 5 years running my own creative brand consultancy, & several decades spotting signals, my work joyfully explores the intersection of brand, design, culture, human behavior in an ever-evolving AI-forward world.
 
 **Insight → Culture → Behavior → Influence**
 
@@ -87,11 +87,4 @@ The opportunity is not simply to become better at using AI. It is to develop an 
 <a href="https://aiascraft.com">AI AS CRAFT</a>
 </p>
 
-
----
-
-<p align="center">
-<a href="https://epicplaydate.co">EPIC PLAYDATE</a> ·
-<a href="https://aiascraft.com">AI AS CRAFT</a>
-</p>
 
