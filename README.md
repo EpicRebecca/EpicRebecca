@@ -31,15 +31,10 @@ My goal is to help you spend less time searching and more time imagining, experi
 | Bundle | Discover |
 |---|---|
 | 001 | [Small Business Essentials](https://github.com/EpicRebecca/the-creative-edits/blob/main/small-business-edit.md) |
-| 002 | AI & GitHub Beginner Essentials · Coming soon |
-| 003 | Designer Essentials · Coming soon |
-| 004 | Solo Founder Essentials · Coming soon |
-| 005 | Content Creator Essentials · Coming soon |
-| 006 | Non-Technical Builder Essentials · Coming soon |
-| 007 | Marketer Essentials · Coming soon |
-| 008 | Creative Professional Essentials · Coming soon |
-
-[Explore all Essentials](https://github.com/EpicRebecca/the-creative-edits)
+| 002 | [AI & GitHub Beginner Essentials](https://github.com/EpicRebecca/the-creative-edits/blob/main/beginner-essentials.md) |
+| 003 | [Designer Essentials](https://github.com/EpicRebecca/the-creative-edits/blob/main/designer-essentials.md) |
+| 004 | [Solo Founder Essentials](https://github.com/EpicRebecca/the-creative-edits/blob/main/solo-founder-essentials.md) |
+| 005 | [Content Creator Essentials](https://github.com/EpicRebecca/the-creative-edits/blob/main/content-creator-essentials.md) |
 
 ---
 
