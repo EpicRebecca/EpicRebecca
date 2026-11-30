@@ -75,7 +75,7 @@ Not every resource requires installation. Some are simply wonderful references.
 
 
 
-## 💎 The Essentials
+## 💎 THE ESSENTIALS
 
 *Creatively curated bundles for your specific needs.*
 
@@ -95,7 +95,7 @@ My goal is to help you spend less time searching and more time imagining, experi
 
 ---
 
-## ✳ The Resource Library
+## ✳ THE RESOURCE LIBRARY
 
 *For design-minded, craft-minded and endlessly curious people.*
 
