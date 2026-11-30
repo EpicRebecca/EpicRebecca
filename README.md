@@ -1,2 +1,58 @@
-# EpicPlaydate
-A GitHub homebase for all creative minds, not just coders. Human-led, taste-driven - without exception.
+<h1 align="center">EPIC PLAYDATE</h1>
+
+<h3 align="center">For creative minds, not just coders.</h3>
+
+<p align="center">
+Human-led. Taste-driven. Without exception.
+</p>
+
+---
+
+## Hi, I'm Rebecca Orlov.
+
+Creative strategist, design principal, founder of Epic Playdate and an endlessly curious AI builder.
+
+I believe technology is a creative medium. My work explores the intersection of brand, design, culture, human behavior and artificial intelligence.
+
+**Insight → Culture → Behavior → Influence**
+
+---
+
+## ✳ The Creative GitHub Edit
+
+A growing, curated library of resources for creative professionals, curious thinkers and non-technical builders.
+
+| Collection | Explore |
+|---|---|
+| 🎯 Brand & Strategy | [Marketing, positioning & discoverability](https://github.com/EpicRebecca/brand-and-strategy) |
+| 🎨 Design & Taste | [Design intelligence & digital experiences](https://github.com/EpicRebecca/design-and-taste) |
+| ✨ Style & Aesthetics | [Art direction, motion & visual expression](https://github.com/EpicRebecca/style-and-aesthetics) |
+| 📚 Content & Culture | [Research, storytelling & publishing](https://github.com/EpicRebecca/content-and-culture) |
+| 🪄 AI as Craft | [AI skills, agents & creative workflows](https://github.com/EpicRebecca/ai-as-craft) |
+| 🧰 Everyday Creative Tools | [Productivity, learning & discovery](https://github.com/EpicRebecca/everyday-creative-tools) |
+
+---
+
+## My philosophy: AI is craft.
+
+I believe there is an incredible need to approach AI as an overarching craft in its own right, encompassing not only what we create, but how we think, design, build, orchestrate and deliver.
+
+It requires fluency, curiosity, experimentation, discernment, taste and a point of view. It also requires thoughtful infrastructure, meaningful context and an understanding of human behavior.
+
+I see two interconnected dimensions of this practice:
+
+**AI as Rails:** The infrastructure, context, systems, security and operational foundations that make AI work.
+
+**AI as Craft:** The human intelligence, creative direction, judgment, imagination and intention that shape how AI works and what it produces.
+
+The opportunity is not simply to become better at using AI. It is to develop an entirely new creative practice around it, expanding what we can imagine, build and deliver.
+
+**Human-led. Taste-driven. Without exception.**
+
+---
+
+<p align="center">
+<a href="https://epicplaydate.co">EPIC PLAYDATE</a> ·
+<a href="https://aiascraft.com">AI AS CRAFT</a>
+</p>
+
