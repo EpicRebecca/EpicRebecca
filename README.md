@@ -18,9 +18,40 @@ With 20 years producing TV commercials and content, 5 years running my own creat
 
 ---
 
-## ✳ The Creative GitHub Edit
+## 💎 The Essentials
 
-A growing, curated library of resources for creative professionals, curious thinkers and non-technical builders.
+*Creatively curated bundles for your specific needs.*
+
+As a generalist, I know firsthand that there are countless ways to approach a project, build an experience or solve a business challenge. It's not always about finding one great tool, but discovering the right combination of resources.
+
+Whether you're a founder, marketer, designer, content creator or simply curious about building with AI, these are handpicked collections inspired by my own creative practice, ongoing explorations and discoveries.
+
+My goal is to help you spend less time searching and more time imagining, experimenting and creating.
+
+| Bundle | Discover |
+|---|---|
+| 001 | [Small Business Essentials](https://github.com/EpicRebecca/the-creative-edits/blob/main/small-business-edit.md) |
+| 002 | AI & GitHub Beginner Essentials · Coming soon |
+| 003 | Designer Essentials · Coming soon |
+| 004 | Solo Founder Essentials · Coming soon |
+| 005 | Content Creator Essentials · Coming soon |
+| 006 | Non-Technical Builder Essentials · Coming soon |
+| 007 | Marketer Essentials · Coming soon |
+| 008 | Creative Professional Essentials · Coming soon |
+
+[Explore all Essentials](https://github.com/EpicRebecca/the-creative-edits)
+
+---
+
+## ✳ The Resource Library
+
+*For design-minded, craft-minded and endlessly curious people.*
+
+Explore by category. A comprehensive collection of GitHub resources organized by creative discipline, capability and area of interest, from brand strategy and visual design to cultural intelligence, AI skills and creative technology.
+
+This is a living library, ever-evolving, growing and changing as I discover new resources, explore emerging technologies and expand my own creative practice.
+
+Explore freely, follow your curiosity and discover new possibilities.
 
 | Collection | Explore |
 |---|---|
@@ -48,6 +79,14 @@ I see two interconnected dimensions of this practice:
 The opportunity is not simply to become better at using AI. It is to develop an entirely new creative practice around it, expanding what we can imagine, build and deliver.
 
 **Human-led. Taste-driven. Without exception.**
+
+---
+
+<p align="center">
+<a href="https://epicplaydate.co">EPIC PLAYDATE</a> ·
+<a href="https://aiascraft.com">AI AS CRAFT</a>
+</p>
+
 
 ---
 
