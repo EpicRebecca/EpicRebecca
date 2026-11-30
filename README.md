@@ -1,6 +1,6 @@
-<img src="./GitHub%20title.png" alt="Epic Playdate" width="100%">
+<img src="./GitHub%20title%20%281%29.png" alt="Epic Playdate | Rebecca Orlov" width="100%">
 
-<h3 align="center">For creative minds, not just coders.</h3>
+<h3 align="center">For all creative minds, not just coders.</h3>
 
 <p align="center">
 Human-led. Taste-driven. Without exception.
@@ -10,9 +10,7 @@ Human-led. Taste-driven. Without exception.
 
 ## Hi, I'm Rebecca Orlov.
 
-Creative strategist, design principal, founder of Epic Playdate and an endlessly curious AI builder.
-
-I believe technology is a creative medium. My work explores the intersection of brand, design, culture, human behavior and artificial intelligence.
+Creative strategist, design principal, founder of Epic Playdate, an endlessly curious AI builder and Gen Alpha mom. With 20 years producing TV commercials and content, 5 years running my own creative brand consultancy, and several decades spotting signals, my work joyfully explores the intersection of brand, design, culture, human behavior in an ever-evolving AI-forward world.
 
 **Insight → Culture → Behavior → Influence**
 
