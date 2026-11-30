@@ -1,4 +1,4 @@
-<img src="./banner.png" alt="Epic Playdate" width="100%">
+<img src="./GitHub%20title.png" alt="Epic Playdate" width="100%">
 
 <h3 align="center">For creative minds, not just coders.</h3>
 
