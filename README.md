@@ -18,6 +18,63 @@ With 20 years producing TV commercials and content, 5 years running my own creat
 
 ---
 
+## ↗ START HERE
+
+### GitHub for the Craft-Minded
+
+New to GitHub? Not a developer? You're in the right place.
+
+This space is for creative thinkers, generalists, founders and endlessly curious people who want to expand what's possible with AI.
+
+### What is GitHub, anyway?
+
+Think of GitHub as an enormous library of human ingenuity. It's where people share software, AI skills, creative frameworks, design systems, applications and resources.
+
+You don't need to know how to code to explore it.
+
+### How does it connect to AI?
+
+- **GitHub:** Where you discover resources.
+- **Your LLM:** The intelligence that helps you understand them.
+- **Your AI workspace:** Where you put them to work.
+- **You:** The person bringing context, taste and creative direction.
+
+### What can I actually discover?
+
+| Resource | What it does |
+|---|---|
+| Prompts | Guide your AI's responses |
+| Skills | Give AI reusable working instructions |
+| Design systems | Inform creative direction |
+| Applications | Expand your digital toolkit |
+| MCP servers | Connect compatible AI tools to external capabilities |
+| Awesome Lists | Help you discover curated collections |
+
+### Let's get started.
+
+1. Create a free GitHub account.
+2. Explore a resource from my library below.
+3. Click Star to save something you love.
+4. Copy the repository link into your preferred AI workspace.
+5. Start with this prompt:
+
+> Explain what this GitHub resource does, why it might be useful to me and how I could use it with my current AI tools. Include compatibility, cost and potential security considerations. Do not install anything without my approval.
+
+Not every resource requires installation. Some are simply wonderful references.
+
+### A few places to explore
+
+- [GitHub Explore](https://github.com/explore)
+- [GitHub Trending](https://github.com/trending)
+- [Awesome Lists](https://github.com/sindresorhus/awesome)
+- [GitHub Skills](https://skills.github.com)
+
+**Curiosity first. Technical fluency follows.**
+
+---
+
+
+
 ## 💎 The Essentials
 
 *Creatively curated bundles for your specific needs.*
