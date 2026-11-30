@@ -1,4 +1,4 @@
-<img src="./banner.gif" alt="Epic Playdate | Rebecca Orlov" width="100%">
+<img src="./GitHub%20title%20Rebecca%20Orlov%20Epic%20Playdate.gif" alt="Epic Playdate | Rebecca Orlov" width="100%">
 
 <h3 align="center">For all creative minds, not just coders.</h3>
 
