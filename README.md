@@ -1,4 +1,4 @@
-<h1 align="center">EPIC PLAYDATE</h1>
+<img src="./banner.png" alt="Epic Playdate" width="100%">
 
 <h3 align="center">For creative minds, not just coders.</h3>
 
